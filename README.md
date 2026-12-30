@@ -3,12 +3,17 @@
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=livehybrid&theme=dark)
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
-### [splunk-mcp](https://github.com/livehybrid/splunk-mcp)
-A FastMCP-based tool for interacting with Splunk Enterprise/Cloud through natural language. This tool provides a set of capabilities for searching Splunk data, managing KV stores, and accessing Splunk resources through an intuitive interface.
+### [Stoker](https://github.com/livehybrid/stoker)
+Stoker is a web UI and control plane for orchestrating fleets of Splunk HEC data generators. You configure a job (a sample pack, a target, a rate and a worker count) in the UI or over the API, press start, and Stoker launches disposable worker containers on Docker Swarm or Kubernetes that stream events to Splunk at the rate you asked for. It is for anyone who needs realistic data flowing into a Splunk test or demo environment.
 
-![stars_badge](https://img.shields.io/github/stars/livehybrid/splunk-mcp?label=Stars)
+![stars_badge](https://img.shields.io/github/stars/livehybrid/stoker?label=Stars)
+
+### [Regulator](https://github.com/livehybrid/regulator)
+Search load generation for Splunk. Regulator simulates concurrent users, measures what the cluster gives back, and stores every run as a reproducible, comparable artefact you can gate a pipeline on. Stoker fills a Splunk cluster with realistic data; Regulator drives realistic search demand against it, so you can see how a deployment copes before your users do.
+
+![stars_badge](https://img.shields.io/github/stars/livehybrid/regulator?label=Stars)
 
 ---
 
@@ -46,11 +51,10 @@ A FastMCP-based tool for interacting with Splunk Enterprise/Cloud through natura
 | [generate-appinspect-markdown-action](https://github.com/livehybrid/generate-appinspect-markdown-action) | GitHub Action that turns AppInspect API results into a Markdown table. | ![stars_badge](https://img.shields.io/github/stars/livehybrid/generate-appinspect-markdown-action?label=) | [![Last commit](https://img.shields.io/github/last-commit/livehybrid/generate-appinspect-markdown-action?label=)](https://github.com/livehybrid/generate-appinspect-markdown-action) |
 | [splunkbase_badges](https://github.com/livehybrid/splunkbase_badges) | Badges showing a Splunk app's Splunkbase downloads, version and compatibility in your Git repos. | ![stars_badge](https://img.shields.io/github/stars/livehybrid/splunkbase_badges?label=) | [![Last commit](https://img.shields.io/github/last-commit/livehybrid/splunkbase_badges?label=)](https://github.com/livehybrid/splunkbase_badges) |
 | [splunk-app-cicd-pattern](https://github.com/livehybrid/splunk-app-cicd-pattern) | A minimal Splunk add-on wired to a build, test and ship pipeline (.conf26 DEV1036). | ![stars_badge](https://img.shields.io/github/stars/livehybrid/splunk-app-cicd-pattern?label=) | [![Last commit](https://img.shields.io/github/last-commit/livehybrid/splunk-app-cicd-pattern?label=)](https://github.com/livehybrid/splunk-app-cicd-pattern) |
-| [regulator](https://github.com/livehybrid/regulator) | Search load generation for Splunk: simulate concurrent users, measure the results and gate a pipeline on them. | ![stars_badge](https://img.shields.io/github/stars/livehybrid/regulator?label=) | [![Last commit](https://img.shields.io/github/last-commit/livehybrid/regulator?label=)](https://github.com/livehybrid/regulator) |
-| [stoker](https://github.com/livehybrid/stoker) | Control plane for fleets of Splunk HEC data generators, with exact-rate pacing and Swarm/Kubernetes drivers. | ![stars_badge](https://img.shields.io/github/stars/livehybrid/stoker?label=) | [![Last commit](https://img.shields.io/github/last-commit/livehybrid/stoker?label=)](https://github.com/livehybrid/stoker) |
 | [stoker-sample-packs](https://github.com/livehybrid/stoker-sample-packs) | Sample eventgen packs for Stoker (nginx access, Linux secure). | ![stars_badge](https://img.shields.io/github/stars/livehybrid/stoker-sample-packs?label=) | [![Last commit](https://img.shields.io/github/last-commit/livehybrid/stoker-sample-packs?label=)](https://github.com/livehybrid/stoker-sample-packs) |
 | [firebox](https://github.com/livehybrid/firebox) | Fast, multi-threaded, eventgen.conf-compatible event generator in Rust (Stoker's engine). | ![stars_badge](https://img.shields.io/github/stars/livehybrid/firebox?label=) | [![Last commit](https://img.shields.io/github/last-commit/livehybrid/firebox?label=)](https://github.com/livehybrid/firebox) |
 | [splunk-sample-export](https://github.com/livehybrid/splunk-sample-export) | Export a representative sample of Splunk events for load testing, with field-name redaction. | ![stars_badge](https://img.shields.io/github/stars/livehybrid/splunk-sample-export?label=) | [![Last commit](https://img.shields.io/github/last-commit/livehybrid/splunk-sample-export?label=)](https://github.com/livehybrid/splunk-sample-export) |
+| [splunk-mcp](https://github.com/livehybrid/splunk-mcp) | Community FastMCP server for working with Splunk through natural language. No longer maintained: use Splunk's official [Splunk MCP Server](https://splunkbase.splunk.com/app/7931) instead. | ![stars_badge](https://img.shields.io/github/stars/livehybrid/splunk-mcp?label=) | [![Last commit](https://img.shields.io/github/last-commit/livehybrid/splunk-mcp?label=)](https://github.com/livehybrid/splunk-mcp) |
 | [splunk-sync-cli](https://github.com/livehybrid/splunk-sync-cli) | Synchronise Splunk knowledge objects between Git and Splunk servers. | ![stars_badge](https://img.shields.io/github/stars/livehybrid/splunk-sync-cli?label=) | [![Last commit](https://img.shields.io/github/last-commit/livehybrid/splunk-sync-cli?label=)](https://github.com/livehybrid/splunk-sync-cli) |
 | [splunk_acs_tools](https://github.com/livehybrid/splunk_acs_tools) | Scripts for managing Splunk Cloud apps and indexes with ACS. | ![stars_badge](https://img.shields.io/github/stars/livehybrid/splunk_acs_tools?label=) | [![Last commit](https://img.shields.io/github/last-commit/livehybrid/splunk_acs_tools?label=)](https://github.com/livehybrid/splunk_acs_tools) |
 | [ddss-restore](https://github.com/livehybrid/ddss-restore) | Restore Splunk buckets from S3 (DDSS) and bring them back into SmartStore. | ![stars_badge](https://img.shields.io/github/stars/livehybrid/ddss-restore?label=) | [![Last commit](https://img.shields.io/github/last-commit/livehybrid/ddss-restore?label=)](https://github.com/livehybrid/ddss-restore) |
